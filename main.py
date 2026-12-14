@@ -43,14 +43,14 @@ MAX_AGE_SEC = 600                       # young coins only
 MIN_PRICE_MULT = 1.15                     # already lifted off launch
 MAX_PRICE_MULT = 4.0                    # but not parabolic
 FLOW_WINDOW_SEC = 75
-MIN_FLOW_RATIO = 2.4                     # recent buy SOL vs sell SOL
+MIN_FLOW_RATIO = 2.4                     # recent buy SOL vs sell SOL (2.6 starved winners)
 MIN_RECENT_BUY = int(0.6 * LAMPORTS)
 
 # --- exits ---------------------------------------------------------------
-TAKE_PROFIT = 0.35
-STOP_LOSS = -0.10
-TRAIL_ARM = 0.15                        # arm trailing after +20%
-TRAIL_DROP = 0.08                       # sell 12% below the peak
+TAKE_PROFIT = 0.32
+STOP_LOSS = -0.09
+TRAIL_ARM = 0.15                        # arm trailing after +15%
+TRAIL_DROP = 0.07                       # sell 7% below the peak
 TIME_STOP_SEC = 600
 
 BUY_SLIPPAGE_BPS = 2500
