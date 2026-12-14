@@ -32,26 +32,26 @@ LAMPORTS = 1_000_000_000
 TARGET_ORDER = int(0.55 * LAMPORTS)      # want this much per position
 MIN_ORDER = int(0.03 * LAMPORTS)         # below this, fees eat the trade
 FILLER_ORDER = int(0.04 * LAMPORTS)      # cheap guardrail round trips
-RESERVE_FRACTION = 0.0092                # stay under the 100 bps cap
+RESERVE_FRACTION = 0.0098                # stay under the 100 bps cap
 
 # --- entry filters (strict stage) ---------------------------------------
-MIN_REAL_RESERVE = int(4.0 * LAMPORTS)
+MIN_REAL_RESERVE = int(2.0 * LAMPORTS)
 MAX_REAL_RESERVE = int(78.0 * LAMPORTS)  # avoid the completion cliff
 MIN_UNIQUE_BUYERS = 14
-MIN_BUY_TRADES = 20
-MAX_AGE_SEC = 1500                       # young coins only
-MIN_PRICE_MULT = 1.4                     # already lifted off launch
-MAX_PRICE_MULT = 14.0                    # but not parabolic
+MIN_BUY_TRADES = 14
+MAX_AGE_SEC = 600                       # young coins only
+MIN_PRICE_MULT = 1.15                     # already lifted off launch
+MAX_PRICE_MULT = 4.0                    # but not parabolic
 FLOW_WINDOW_SEC = 75
-MIN_FLOW_RATIO = 2.2                     # recent buy SOL vs sell SOL
-MIN_RECENT_BUY = int(1.2 * LAMPORTS)
+MIN_FLOW_RATIO = 2.4                     # recent buy SOL vs sell SOL
+MIN_RECENT_BUY = int(0.6 * LAMPORTS)
 
 # --- exits ---------------------------------------------------------------
-TAKE_PROFIT = 0.38
-STOP_LOSS = -0.17
-TRAIL_ARM = 0.20                        # arm trailing after +20%
-TRAIL_DROP = 0.12                       # sell 12% below the peak
-TIME_STOP_SEC = 1500
+TAKE_PROFIT = 0.35
+STOP_LOSS = -0.10
+TRAIL_ARM = 0.15                        # arm trailing after +20%
+TRAIL_DROP = 0.08                       # sell 12% below the peak
+TIME_STOP_SEC = 600
 
 BUY_SLIPPAGE_BPS = 2500
 SELL_SLIPPAGE_BPS = 3000
